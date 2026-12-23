@@ -80,7 +80,7 @@ const qrSize = firstQr ? await imgSize(firstQr.qr) : null;
             <>
               <div class="row">
                 <span class="no">{catalogNo(p.no)}</span>
-                <h3>{p.name}</h3>
+                <h3>{p.cover ? <a href={localePath(lang, `/tools/${p.slug}/`)}>{p.name}</a> : p.name}</h3>
                 <span class="what">{p.summary[lang]}</span>
                 <span class="meta">
                   {p.platform}
