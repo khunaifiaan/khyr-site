@@ -49,6 +49,7 @@ content:
           - { name: en, label: English, type: string, list: true }
           - { name: id, label: Indonesian, type: string, list: true }
       - { name: image, label: Image, type: image }
+      - { name: cover, label: "Product page image (gives the product its own page at /tools/slug/)", type: image }
       - name: cta
         label: Button text
         type: object

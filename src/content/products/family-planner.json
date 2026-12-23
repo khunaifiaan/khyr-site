@@ -1,0 +1,19 @@
+{
+  "slug": "family-planner",
+  "no": 9,
+  "name": "Family Planner",
+  "featured": false,
+  "status": "live",
+  "platform": "Notion template",
+  "price": "$5",
+  "summary": {
+    "en": "One Notion page for the household: calendar, meal plan, chores and a simple budget.",
+    "id": "Satu halaman Notion untuk urusan rumah: kalender, menu makan, tugas rumah, dan anggaran sederhana."
+  },
+  "cta": {
+    "en": "Get the template",
+    "id": "Ambil templatenya"
+  },
+  "url": "https://khyrlabs.gumroad.com/l/familyplanner",
+  "cover": "/images/family-planner-pin.webp"
+}

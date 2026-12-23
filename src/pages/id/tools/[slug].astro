@@ -1,0 +1,13 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import ProductPage from '../../../components/ProductPage.astro';
+import { getProducts } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const products = await getProducts();
+  return products.filter((p) => p.data.cover).map((item) => ({ params: { slug: item.data.slug }, props: { item } }));
+}
+const { item } = Astro.props as { item: CollectionEntry<'products'> };
+---
+
+<ProductPage lang="id" item={item} />

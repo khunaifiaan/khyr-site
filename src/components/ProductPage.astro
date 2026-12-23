@@ -1,0 +1,48 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { imgSize } from '../lib/content';
+import { t, localePath, catalogNo, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  item: CollectionEntry<'products'>;
+}
+const { lang, item } = Astro.props;
+const p = item.data;
+const cover = p.cover ?? p.image;
+const size = cover ? await imgSize(cover) : null;
+const price = p.price === 'free' ? t(lang, 'free') : p.price;
+---
+
+<Base lang={lang} path={`/tools/${p.slug}/`} title={p.name} description={p.summary[lang]} image={cover}>
+  <div class="page-top">
+    <div class="wrap">
+      <a class="back" href={localePath(lang, '/#tools')}>{t(lang, 'back_tools')}</a>
+      <div class="product">
+        {
+          cover && size && (
+            <img class="product-cover" src={cover} alt={`${p.name}: ${p.summary[lang]}`} width={size.width} height={size.height} decoding="async" />
+          )
+        }
+        <div>
+          <p class="mono">{catalogNo(p.no)} · {p.platform}</p>
+          <h1 class="product-title">{p.name}</h1>
+          <p class="lede">{p.summary[lang]}</p>
+          {
+            p.highlights && p.highlights[lang].length > 0 && (
+              <>
+                <p class="mono" style="margin-top:28px">{t(lang, 'whats_inside')}</p>
+                <ul class="product-list">{p.highlights[lang].map((h) => <li>{h}</li>)}</ul>
+              </>
+            )
+          }
+          <div class="actions">
+            <a class="btn primary" href={p.url} target="_blank" rel="noopener">{p.cta[lang]} · {price}</a>
+          </div>
+          <p class="hint">{t(lang, 'buy_note')}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</Base>
