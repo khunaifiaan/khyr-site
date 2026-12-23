@@ -30,6 +30,7 @@ const products = defineCollection({
     summary: pair,
     highlights: opt(z.object({ en: z.array(z.string()), id: z.array(z.string()) })),
     image: opt(z.string()),
+    cover: opt(z.string()),
     cta: pair,
     url: z.url(),
     site: opt(z.url()),
