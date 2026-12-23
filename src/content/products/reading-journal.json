@@ -1,0 +1,33 @@
+{
+  "slug": "reading-journal",
+  "no": 7,
+  "name": "Reading Journal 2027",
+  "featured": false,
+  "status": "live",
+  "platform": "Printable PDF, A4 / Letter",
+  "price": "$5",
+  "summary": {
+    "en": "A printable year of reading: a 52-book shelf to color in, a year in pixels, reviews and a TBR list.",
+    "id": "Satu tahun membaca dalam versi cetak: rak 52 buku untuk diwarnai, year in pixels, ulasan, dan daftar TBR."
+  },
+  "highlights": {
+    "en": [
+      "52-book shelf you color in as you go",
+      "Monthly log with star ratings and a genre tracker",
+      "Full reviews, mini reviews and a page for quotes",
+      "Year in pixels, TBR, series, book club and a top-5 review page"
+    ],
+    "id": [
+      "Rak 52 buku yang diwarnai setiap selesai membaca",
+      "Log bulanan dengan rating bintang dan pelacak genre",
+      "Ulasan lengkap, ulasan singkat, dan halaman kutipan",
+      "Year in pixels, TBR, seri, klub buku, dan halaman top 5"
+    ]
+  },
+  "cta": {
+    "en": "Get the journal",
+    "id": "Ambil jurnalnya"
+  },
+  "url": "https://khyrlabs.gumroad.com/l/readingjournal",
+  "cover": "/images/reading-journal-cover.webp"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "budget-planner",
+  "no": 10,
+  "name": "Paycheck Budget Planner 2027",
+  "featured": false,
+  "status": "live",
+  "platform": "Google Sheets, Excel",
+  "price": "$5",
+  "summary": {
+    "en": "Plan every paycheck, biweekly or monthly, and see where the money goes before it goes.",
+    "id": "Rencanakan setiap gajian, dua mingguan atau bulanan, dan lihat ke mana uang pergi sebelum habis."
+  },
+  "cta": {
+    "en": "Get the planner",
+    "id": "Ambil plannernya"
+  },
+  "url": "https://khyrlabs.gumroad.com/l/budgetplanner",
+  "cover": "/images/budget-planner-pin.webp"
+}

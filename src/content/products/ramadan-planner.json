@@ -1,0 +1,33 @@
+{
+  "slug": "ramadan-planner",
+  "no": 8,
+  "name": "Ramadan Family Planner 2027",
+  "featured": false,
+  "status": "live",
+  "platform": "Printable PDF, A4 / Letter",
+  "price": "$6",
+  "summary": {
+    "en": "Seventeen printable pages to plan Ramadan as a family, from sahur menus to the Eid checklist.",
+    "id": "Tujuh belas halaman cetak untuk merencanakan Ramadan bersama keluarga, dari menu sahur sampai daftar persiapan Lebaran."
+  },
+  "highlights": {
+    "en": [
+      "30-day tracker for fasting, prayers, tarawih and Quran",
+      "Weekly sahur and iftar meal plan with a grocery list",
+      "Good deeds and fasting charts for kids",
+      "Zakat worksheet, charity log and Eid checklist"
+    ],
+    "id": [
+      "Pelacak 30 hari untuk puasa, salat, tarawih, dan Quran",
+      "Rencana menu sahur dan buka mingguan dengan daftar belanja",
+      "Chart kebaikan dan chart puasa untuk anak",
+      "Lembar hitung zakat, catatan sedekah, dan daftar persiapan Lebaran"
+    ]
+  },
+  "cta": {
+    "en": "Get the planner",
+    "id": "Ambil plannernya"
+  },
+  "url": "https://khyrlabs.gumroad.com/l/ramadanplanner",
+  "cover": "/images/ramadan-planner-cover.webp"
+}

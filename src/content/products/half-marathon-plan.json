@@ -5,7 +5,7 @@
   "featured": false,
   "status": "live",
   "platform": "PDF, A4 / Letter",
-  "price": "free",
+  "price": "$7",
   "summary": {
     "en": "Twelve weeks, two plans and pace zones worked out from your 5K time.",
     "id": "Dua belas minggu, dua rencana, dan zona pace yang dihitung dari waktu 5K Anda."
@@ -14,5 +14,6 @@
     "en": "Get the plan",
     "id": "Ambil rencananya"
   },
-  "url": "https://khyrlabs.gumroad.com/l/halfmarathonplan"
+  "url": "https://khyrlabs.gumroad.com/l/halfmarathonplan",
+  "cover": "/images/half-marathon-pin.webp"
 }
